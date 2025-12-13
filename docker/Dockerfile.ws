@@ -11,6 +11,7 @@ COPY ./apps/ws ./apps/ws
 
 
 RUN bun install 
+ENV DATABASE_URL="postgresql://dummy:dummy@localhost:5432/dummy"
 RUN bun run db:generate
 
 EXPOSE 8081
